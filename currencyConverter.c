@@ -12,7 +12,7 @@
 ‎    char transactionType[10];
 ‎    float amountDollar;
     int validInput = 0;
-    float exchangeRate = 1370.00;
+    const float exchangeRate = 1370.00;
 ‎
 ‎    printf("\n\nWELCOME!!!!\n");
     do {
