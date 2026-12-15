@@ -13,12 +13,15 @@ int main()
 	float amountDollar;
 	int validInput;
 	const float exchangeRate = 1370;
-	float balance = 0;
+	float balance;
 	char choice;
 
+	printf("WELCOME!!!!\n");
+	
+	printf("Enter an initial balance: ");
+	scanf("%f", &balance);    
+	
 	do {
-		printf("\n\nWELCOME!!!!\n");
-
 		validInput = 0;
 
 		do {
