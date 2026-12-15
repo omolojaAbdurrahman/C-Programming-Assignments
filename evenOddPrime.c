@@ -48,7 +48,7 @@ int main()
     
     else {
         printf("%d is not a prime number\n", num);
-    }f
+    }
 
     return 0;
 }
