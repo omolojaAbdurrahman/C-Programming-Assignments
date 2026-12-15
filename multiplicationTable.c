@@ -1,22 +1,23 @@
-/******************************************************************************
-
-Welcome to GDB Online.
-  GDB online is an online compiler and debugger tool for C, C++, Python, PHP, Ruby,
-  C#, OCaml, VB, Perl, Swift, Prolog, Javascript, Pascal, COBOL, HTML, CSS, JS
-  Code, Compile, Run and Debug online from anywhere in world.
-
-*******************************************************************************/
 #include <stdio.h>
 
 int main()
 {
-	int num, i;
+	int num, i, j;
 
+	/*
 	printf("Enter a number to generate its multiplication table: ");
 	scanf("%d", &num);
 
 	for (i = 1; i <= 12; i++) {
 		printf("%d X %d = %d\n", num, i, num*i);
+	}
+	*/
+	
+	for (i = 1; i <= 12; i++) {
+	    for (j = 1; j <= 12; j++) {
+	        printf("%2d X %2d = %3d  ", j, i, j*i);
+	    }
+	    printf("\n");
 	}
 
 	return 0;
