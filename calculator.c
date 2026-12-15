@@ -50,6 +50,11 @@ int main() {
 			printf("Result: %.2f\n", result);
 			break;
 
+		case '%':
+			result = (int)num_1 % (int)num_2;
+			printf("Result: %.2f\n", result);
+			break;			
+
 		case '/':
 			if (num_2 != 0) {
 				result = num_1 / num_2;
@@ -64,7 +69,7 @@ int main() {
 			printf("Invalid Operator\n");
 		}
 
-		printf("Do you want to perform another calculation? (y/n) \n");
+		printf("Do you want to perform another calculation? (y/n)");
 		scanf(" %c", & choice);
 
 	}
