@@ -8,7 +8,7 @@ Use an if-else if ladder to print the grade for the average:
 70 and above: A
 60 to 69: B
 50 to 59: C
-40 to 49:59
+40 to 49: D
 Reject scores outside 0-100 and ask again.
 */
 
